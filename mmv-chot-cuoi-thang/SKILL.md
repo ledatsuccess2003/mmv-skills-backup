@@ -1,6 +1,6 @@
 ---
 name: mmv-chot-cuoi-thang
-description: Chốt file tồn kho MMV theo tháng; đối chiếu OUT, Movement, Movement 2, Material; phân bổ vật tư tiêu hao theo số bè/ngân sách, cờ x, lọc ex-stock, giữ form và QC Closing.
+description: Chốt file tồn kho MMV theo tháng; đối chiếu OUT, Movement, Movement 2, Material; phân bổ vật tư tiêu hao theo số bè/ngân sách, cờ x, lọc ex-stock, giữ form và QC Closing; truy serial và đối chiếu nhận, giao đổi bè theo tháng.
 ---
 
 # MMV chốt cuối tháng
@@ -43,3 +43,7 @@ Script `scripts/check_consumable_sync.py` chỉ đọc file và bắt cả dòng
 ## Đổi mã và xử lý ghi chú chuyển kỳ
 
 Đọc [references/stock-close-reconciliation.md](references/stock-close-reconciliation.md) trước khi đổi mã trên OUT, bổ sung phiếu, chuyển Remark theo ngoại lệ job hoặc so bản nháp với bản chốt. Tài liệu hướng dẫn dùng công cụ kiểm tra độc lập sau khi lưu file.
+
+## Sổ bè Exchange theo tháng
+
+Đọc [references/liferaft-exchange-chain.md](references/liferaft-exchange-chain.md) khi chốt sổ bè riêng, bổ sung lô nhận, truy nguồn theo serial hoặc đối chiếu giao đổi giữa các kỳ. Giữ đúng kỳ nhận và kỳ giao của từng chứng từ.

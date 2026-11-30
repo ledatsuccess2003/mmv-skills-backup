@@ -1,6 +1,6 @@
 ---
 name: mmv-warehouse-logistics
-description: "Quản lý Warehouse & Logistics MMV: phiếu IN/OUT, SIT IN/OUT, Material/Movement, đối chiếu DO/RO/WO, phân bổ vật tư tiêu hao cho job service bè, QC chốt tháng, rental/exchange, tem hàng, Packing List và Packaging Label. Dùng khi xử lý chứng từ hoặc công cụ kho/giao hàng MMV; không áp dụng cho công việc không liên quan."
+description: "Quản lý Warehouse & Logistics MMV: phiếu IN/OUT, SIT IN/OUT, Material/Movement, đối chiếu DO/RO/WO, phân bổ vật tư tiêu hao cho job service bè, QC chốt tháng, rental, truy serial và theo dõi bè exchange từ nhận đến giao đổi, tem hàng, Packing List và Packaging Label. Dùng khi xử lý chứng từ hoặc công cụ kho/giao hàng MMV; không áp dụng cho công việc không liên quan."
 metadata:
   short-description: Kho MMV, logistics nội địa, chứng từ và tem in
 ---
@@ -30,6 +30,7 @@ Bản cập nhật 2026-11-23, tổng hợp skill cũ và các yêu cầu/đính
 | Điều tra chênh lệch tồn, DO chưa xuất, Hammar | [references/reconciliation.md](references/reconciliation.md) |
 | Phân bổ tiêu hao theo job/số bè/ngân sách, sửa phiếu, cờ x, giữ form và báo cáo Closing | [references/consumable-allocation.md](references/consumable-allocation.md) |
 | Vật tư tiêu hao, rental, exchange, HSD/forecast | [references/operations.md](references/operations.md) |
+| Truy nguồn theo serial và cập nhật sổ bè Exchange theo tháng | [references/liferaft-exchange-chain.md](references/liferaft-exchange-chain.md) |
 | Tem, đóng gói, Packing List, upload/OCR, PDF | [references/printing.md](references/printing.md) |
 | Danh bạ, mã đã xác nhận, thư mục công ty | [references/company-context.md](references/company-context.md) |
 | Đánh giá SOP Supply Chain/Procurement | [references/sop-review.md](references/sop-review.md) |
